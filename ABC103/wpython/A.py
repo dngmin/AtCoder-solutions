@@ -1,0 +1,5 @@
+A1, A2, A3 = map(int,input().split())
+T12 = A1 - A2 if A1 - A2 >= 0 else -(A1 - A2)
+T13 = A1 - A3 if A1 - A3 >= 0 else -(A1 - A3)
+T23 = A2 - A3 if A2 - A3 >= 0 else -(A2 - A3)
+print(sum([T12, T13, T23]) - max(T12, T13, T23))
